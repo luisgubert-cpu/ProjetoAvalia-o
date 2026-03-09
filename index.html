@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paraíso do Sul - Pontos Turísticos do Brasil</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Título Principal */
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        /* Barra de Pesquisa */
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: rgba(255,255,255,0.95);
+            border-radius: 30px;
+            padding: 12px 25px;
+            max-width: 500px;
+            margin: 0 auto 40px auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .search-box svg {
+            width: 20px;
+            height: 20px;
+            fill: #666;
+            margin-right: 10px;
+        }
+
+        .search-box span {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        /* Seção Destaque - Cataratas */
+        .highlight-section {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            margin-bottom: 20px;
+            background: rgba(0,0,0,0.3);
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        .highlight-text {
+            flex: 1;
+        }
+
+        .highlight-text h2 {
+            font-size: 2em;
+            margin-bottom: 15px;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        .highlight-text p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+        }
+
+        .highlight-image {
+            flex: 1;
+        }
+
+        .highlight-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+        }
+
+        /* Título Outros Pontos */
+        .section-title {
+            text-align: center;
+            font-size: 1.8em;
+            margin: 20px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        /* Grid de Imagens */
+        .tourism-grid {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .tourism-card {
+            text-align: center;
+            flex: 1;
+            max-width: 300px;
+        }
+
+        .tourism-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            transition: transform 0.3s;
+        }
+
+        .tourism-card img:hover {
+            transform: scale(1.05);
+        }
+
+        .tourism-card h3 {
+            margin-top: 10px;
+            font-size: 1.2em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+        }
+
+        /* Linha Tracejada */
+        .dashed-line {
+            border: none;
+            border-top: 2px dashed rgba(255,255,255,0.5);
+            margin: 20px 0;
+        }
+
+        /* Descrição do Site */
+        .site-description {
+            text-align: center;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .company-name {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+
+        .owner-name {
+            font-family: 'Brush Script MT', cursive;
+            font-size: 1.8em;
+            color: #ffd700;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .highlight-section {
+                flex-direction: column;
+            }
+            
+            .tourism-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Título Principal -->
+        <h1>Pontos Turísticos do Brasil</h1>
+
+        <!-- Barra de Pesquisa -->
+        <div class="search-box">
+            <svg viewBox="0 0 24 24">
+                <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+            </svg>
+            <span>Pesquisas</span>
+        </div>
+
+        <!-- Seção Destaque: Cataratas do Iguaçu -->
+        <div class="highlight-section">
+            <div class="highlight-text">
+                <h2>Cataratas do Iguaçu</h2>
+                <p>Uma das maiores maravilhas da natureza, localizada na fronteira entre Brasil e Argentina. Com 275 quedas d'água que chegam a 80 metros de altura, as Cataratas do Iguaçu oferecem uma experiência única de contemplação da força da natureza. Patrimônio Natural da Humanidade pela UNESCO e uma das 7 Novas Maravilhas da Natureza.</p>
+            </div>
+            <div class="highlight-image">
+                <img src="https://s2-g1.glbimg.com/d44a7e2002ecf668f67742cb7ad06541300b38b8.png" alt="Cataratas do Iguaçu">
+            </div>
+        </div>
+
+        <!-- Título Outros Pontos -->
+        <h2 class="section-title">Outros Pontos Turísticos</h2>
+
+        <!-- Grid de 3 Imagens -->
+        <div class="tourism-grid">
+            <div class="tourism-card">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/e4/12/c9/visao-privilegiada.jpg?w=600&h=400&s=1" alt="Cristo Redentor">
+                <h3>Cristo Redentor</h3>
+            </div>
+            <div class="tourism-card">
+                <img src="https://s2-g1.glbimg.com/8b3ce4e6ca4869d3f23d653498f491727146c622.png" alt="Lençóis Maranhenses">
+                <h3>Lençóis Maranhenses</h3>
+            </div>
+            <div class="tourism-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Praia_de_Copacabana_-_Rio_de_Janeiro%2C_Brasil.jpg" alt="Praia de Copacabana">
+                <h3>Praia de Copacabana</h3>
+            </div>
+        </div>
+
+        <!-- Linha Tracejada -->
+        <hr class="dashed-line">
+
+        <!-- Descrição do Site -->
+        <p class="site-description">
+            Descubra os destinos mais incríveis do Brasil. Do Norte ao Sul, do Leste ao Oeste, 
+            o Paraíso do Sul traz para você as melhores experiências turísticas do país.
+        </p>
+
+        <!-- Footer -->
+        <footer>
+            <span class="company-name">Paraíso do Sul</span>
+            <span class="owner-name">Luis F</span>
+        </footer>
+    </div>
+</body>
+</html>
